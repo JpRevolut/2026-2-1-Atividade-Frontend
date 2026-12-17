@@ -28,7 +28,7 @@
   - [x] Autentique usando o dummyjson (ver documentação em https://dummyjson.com/docs/auth)
   - [x] Armazene localmente os dados do usuário
   - [x] Redirecione para uma página de dashboard, ainda não criada `/dasboard`
-  - [ ] Commit com a mensagem "Criado o login"
+  - [x] Commit com a mensagem "Criado o login"
 - [x] 8. criar a tela de dashboard
   - [x] Criar página `/src/app/dashboard/page.tsx`)
   - [x] Verifique se usuário esta conectado (pode usar middleware.ts)
@@ -36,7 +36,7 @@
   - [x] Crie um formulário para seguir o ciclo de CRUD (criar, atualizar e apagar).
   - [x] Verifique / valide frase e autor.
   - [x] Armazene localmente os autores para facilitar a digitação no formulário acima.
-  - [ ] Commit com a mensagem "Criado de frases"
+  - [x] Commit com a mensagem "Criado de frases"
 - [x] 9. Publicar projeto no repositório do github
 
 **Lembretes**
